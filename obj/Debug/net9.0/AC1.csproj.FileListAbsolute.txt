@@ -1,0 +1,15 @@
+C:\Users\smart dell\Desktop\Practicas-chams\AC1\obj\Debug\net9.0\AC1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\smart dell\Desktop\Practicas-chams\AC1\obj\Debug\net9.0\AC1.AssemblyInfoInputs.cache
+C:\Users\smart dell\Desktop\Practicas-chams\AC1\obj\Debug\net9.0\AC1.AssemblyInfo.cs
+C:\Users\smart dell\Desktop\Practicas-chams\AC1\obj\Debug\net9.0\AC1.csproj.CoreCompileInputs.cache
+C:\Users\smart dell\Desktop\Practicas-chams\AC1\obj\Debug\net9.0\AC1.sourcelink.json
+C:\Users\smart dell\Desktop\Practicas-chams\AC1\bin\Debug\net9.0\AC1.exe
+C:\Users\smart dell\Desktop\Practicas-chams\AC1\bin\Debug\net9.0\AC1.deps.json
+C:\Users\smart dell\Desktop\Practicas-chams\AC1\bin\Debug\net9.0\AC1.runtimeconfig.json
+C:\Users\smart dell\Desktop\Practicas-chams\AC1\bin\Debug\net9.0\AC1.dll
+C:\Users\smart dell\Desktop\Practicas-chams\AC1\bin\Debug\net9.0\AC1.pdb
+C:\Users\smart dell\Desktop\Practicas-chams\AC1\obj\Debug\net9.0\AC1.dll
+C:\Users\smart dell\Desktop\Practicas-chams\AC1\obj\Debug\net9.0\refint\AC1.dll
+C:\Users\smart dell\Desktop\Practicas-chams\AC1\obj\Debug\net9.0\AC1.pdb
+C:\Users\smart dell\Desktop\Practicas-chams\AC1\obj\Debug\net9.0\AC1.genruntimeconfig.cache
+C:\Users\smart dell\Desktop\Practicas-chams\AC1\obj\Debug\net9.0\ref\AC1.dll
